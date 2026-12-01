@@ -1,9 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/justintime1888/justintime1888/main/assets/header-dark.svg?v=3">
-  <img src="https://raw.githubusercontent.com/justintime1888/justintime1888/main/assets/header-light.svg?v=3" alt="Justin Parra · Semiconductors, chip design and robotics · Rutgers ECE" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/justintime1888/justintime1888/main/assets/header-dark.svg?v=4">
+  <img src="https://raw.githubusercontent.com/justintime1888/justintime1888/main/assets/header-light.svg?v=4" alt="Justin Parra · Semiconductors, chip design and robotics · Rutgers ECE" width="100%">
 </picture>
 
-I want to make chips, and I mean actually manufacture them. Right now I'm working on yield and process control models, and my capstone is an FPGA controller that uses on-chip ML to decide when it's safe to overclock. I've also built real hardware end to end: I'm the president of **Rutgers Micromouse**, and our robot **Antigravitieee** took **1st place at the 2026 IEEE Montclair Micromouse Competition**. B.S. Electrical & Computer Engineering, Rutgers–New Brunswick, December 2027.
+Every robot I've built runs on a chip someone else made. I want to be one of the people who make them.
+
+That's the plan: **semiconductor manufacturing first, chip design next, and robots the whole way**. My micromouse **Antigravitieee** took **1st place at the 2026 IEEE Montclair Micromouse Competition**, and I'm president of **Rutgers Micromouse**. Now I'm modeling wafer yield, building process-control tools, and leading an FPGA capstone that uses on-chip ML to decide when a chip can safely run faster. B.S. Electrical & Computer Engineering, Rutgers–New Brunswick, December 2027.
 
 Open to **2027 internships and co-ops** in **semiconductor manufacturing, process and yield engineering, and chip design**. I'm willing to relocate.
 
@@ -14,40 +16,15 @@ Open to **2027 internships and co-ops** in **semiconductor manufacturing, proces
 
 ## Path
 
-I finish one node before I start the next. Solid nodes are done, the bold ones are what I'm working on now, and dashed ones come next.
+A skill tree I'm working down, one node at a time. I finish a node before I start the next one.
 
-```mermaid
-flowchart LR
-  root([Rutgers ECE · Dec 2027]):::now
+<img src="https://raw.githubusercontent.com/justintime1888/justintime1888/main/assets/path.svg?v=1" alt="Career path tree: chip design, semiconductor manufacturing and robotics branches meet at a 2027 internship, graduation, a master's, and the goal of process engineer at a leading-edge fab" width="100%">
 
-  root --> S1
-  subgraph semis [Semiconductor manufacturing]
-    direction LR
-    S1[Wafer yield simulator]:::done --> S2[SPC fab monitor]:::now --> S3[Wafer-map defect classifier]:::locked --> S4[Run-to-run control + virtual metrology]:::locked --> S5[Fab internship]:::locked --> S6[Master's in semiconductor manufacturing]:::locked
-  end
-
-  root --> C1
-  subgraph chips [Chip design]
-    direction LR
-    C1[FPGA capstone: per-chip ML controller]:::now --> C2[RISC-V core in Verilog]:::locked --> C3[Verification with cocotb]:::locked --> C4[Tiny Tapeout chip]:::locked
-  end
-
-  root --> R1
-  subgraph robots [Robotics]
-    direction LR
-    R1[Antigravitieee · 1st place Montclair 2026]:::done --> R2[V2 board bring-up]:::now --> R3[Next competition]:::locked
-  end
-
-  classDef done fill:#1f6feb,stroke:#1f6feb,color:#ffffff
-  classDef now fill:#ffffff,stroke:#1f6feb,stroke-width:3px,color:#111111
-  classDef locked fill:#f6f8fa,stroke:#8c959f,stroke-dasharray:5 4,color:#57606a
-```
-
-**Semiconductor manufacturing:** [wafer-yield-simulator](https://github.com/justintime1888/wafer-yield-simulator) ✓ → [spc-fab-monitor](https://github.com/justintime1888/spc-fab-monitor) (now) → wafer-map defect classifier → run-to-run control → fab internship → master's
-**Chip design:** FPGA capstone (now, demo Dec 2026) → RISC-V core → cocotb verification → Tiny Tapeout
+**Semiconductor manufacturing:** [wafer-yield-simulator](https://github.com/justintime1888/wafer-yield-simulator) ✓ → [spc-fab-monitor](https://github.com/justintime1888/spc-fab-monitor) ✓ → wafer-map defect classifier (now) → run-to-run control<br>
+**Chip design:** FPGA capstone (now, demo Dec 2026) → RISC-V core → cocotb verification → Tiny Tapeout<br>
 **Robotics:** [Antigravitieee](https://github.com/RutgersMicromouse/Micromouse-2027) ✓ → V2 board (now) → next competition
 
-**Timeline:** Spring 2027 (Electronic Devices, FPGA capstone, Embedded Systems I) → Summer 2027 internship → Fall 2027 (Embedded Systems II) → graduate Dec 2027 → master's
+**Then:** Summer 2027 internship → graduate Dec 2027 → master's → process engineer at a leading-edge fab
 
 ## Work
 
