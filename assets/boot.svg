@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Terminal boot log. JP-OS: Justin Parra, Rutgers ECE. Done: micromouse 1st place IEEE Montclair 2026, wafer yield simulator, SPC fab monitor. In progress: FPGA capstone, wafer-map defect classifier. Next: Tiny Tapeout. Graduating Dec 2027. Target: leading-edge fab.">
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,"Cascadia Mono",Consolas,Menlo,monospace;font-size:21px;fill:#c9d1d9;white-space:pre}
+    .dim{fill:#6e7681}.ok{fill:#3fb950}.wait{fill:#d29922}.blue{fill:#58a6ff}.big{font-size:40px;font-weight:700;fill:#f0f6fc}
+    .cur{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion: reduce){.cur{animation:none}}
+  </style>
+  <rect width="1200" height="470" rx="14" fill="#0d1117"/>
+  <rect x=".5" y=".5" width="1199" height="469" rx="14" fill="none" stroke="#30363d"/>
+  <path d="M0 14 A14 14 0 0 1 14 0 H1186 A14 14 0 0 1 1200 14 V44 H0 Z" fill="#161b22"/>
+  <circle cx="26" cy="22" r="6.5" fill="#30363d"/><circle cx="48" cy="22" r="6.5" fill="#30363d"/><circle cx="70" cy="22" r="6.5" fill="#30363d"/>
+  <text x="600" y="29" text-anchor="middle" class="dim" style="font-size:15px">justin@rutgers: ~</text>
+
+  <text x="48" y="104" class="big">JUSTIN PARRA</text>
+  <text x="48" y="140" class="dim">JP-OS v2027.12 · Electrical &amp; Computer Engineering · Rutgers</text>
+  <text x="48" y="182">booting...</text>
+  <text x="48" y="216"><tspan class="ok">[ OK ]</tspan> micromouse ........... <tspan class="blue">1st place, IEEE Montclair 2026</tspan></text>
+  <text x="48" y="246"><tspan class="ok">[ OK ]</tspan> wafer-yield-simulator</text>
+  <text x="48" y="276"><tspan class="ok">[ OK ]</tspan> spc-fab-monitor</text>
+  <text x="48" y="306"><tspan class="wait">[WAIT]</tspan> fpga-capstone ........ demo Dec 8</text>
+  <text x="48" y="336"><tspan class="wait">[WAIT]</tspan> defect-classifier</text>
+  <text x="48" y="366"><tspan class="dim">[    ] tiny-tapeout</tspan></text>
+  <text x="48" y="408"><tspan class="dim">grad</tspan> ................. Dec 2027 (9 courses left)</text>
+  <text x="48" y="442"><tspan class="blue">&gt;</tspan> target: leading-edge fab<tspan class="cur">█</tspan></text>
+</svg>

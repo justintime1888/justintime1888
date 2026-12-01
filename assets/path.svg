@@ -1,35 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="940" viewBox="0 0 1200 940" role="img" aria-label="Career path tree. Start: Rutgers ECE. Three branches: chip design, semiconductor manufacturing, robotics. They meet at a 2027 internship, graduation, a master's, and the goal: process engineer at a leading-edge fab.">
   <style>
     /* To move a node: change its class to done, now or locked. */
-    .bg{fill:#ffffff}
-    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}
-    .t{font-size:17px;font-weight:600}
-    .s{font-size:12.5px}
-    .h{font-size:12px;font-weight:700;letter-spacing:2.5px;fill:#6e6e73}
-    .e{fill:none;stroke:#d2d2d7;stroke-width:2}
-    .e.on{stroke:#0071e3}
-    .done rect{fill:#0071e3;stroke:#0071e3}
-    .done .t,.done .s{fill:#ffffff}
-    .done .s{opacity:.85}
-    .now rect{fill:#ffffff;stroke:#0071e3;stroke-width:3}
-    .now .t{fill:#111111}.now .s{fill:#0071e3}
-    .locked rect{fill:#fbfbfd;stroke:#c7c7cc;stroke-width:1.5;stroke-dasharray:6 5}
-    .locked .t{fill:#6e6e73}.locked .s{fill:#a1a1a6}
-    .goal rect{fill:#111111}
-    .goal .t{fill:#ffffff;font-size:22px}.goal .s{fill:#d2d2d7;font-size:14px}
-    .pill{fill:#ffffff}
-    .tag{font-size:10px;font-weight:700;letter-spacing:1.5px;fill:#ffffff}
-    .tagbg{fill:#0071e3}
-    @media (prefers-color-scheme: dark){
-      .bg,.pill{fill:#0d1117}
-      .e{stroke:#30363d}
-      .now rect{fill:#0d1117}.now .t{fill:#f0f6fc}.now .s{fill:#58a6ff}
-      .locked rect{fill:#0d1117;stroke:#484f58}.locked .t{fill:#8b949e}.locked .s{fill:#6e7681}
-      .goal rect{fill:#f0f6fc}.goal .t{fill:#0d1117}.goal .s{fill:#57606a}
-      .h{fill:#8b949e}
-    }
+    .bg{fill:#0d1117}
+    text{font-family:ui-monospace,SFMono-Regular,"Cascadia Mono",Consolas,Menlo,monospace;text-anchor:middle}
+    .t{font-size:16px;font-weight:600}
+    .s{font-size:12px}
+    .h{font-size:13px;font-weight:700;fill:#58a6ff}
+    .e{fill:none;stroke:#30363d;stroke-width:2}
+    .e.on{stroke:#3fb950}
+    .done rect{fill:#0f2417;stroke:#3fb950;stroke-width:1.5}
+    .done .t{fill:#3fb950}.done .s{fill:#8b949e}
+    .now rect{fill:#231c0c;stroke:#d29922;stroke-width:2}
+    .now .t{fill:#e3b341}.now .s{fill:#8b949e}
+    .locked rect{fill:#0d1117;stroke:#484f58;stroke-width:1.5;stroke-dasharray:6 5}
+    .locked .t{fill:#8b949e}.locked .s{fill:#6e7681}
+    .goal rect{fill:#161b22;stroke:#58a6ff;stroke-width:2}
+    .goal .t{fill:#f0f6fc;font-size:21px}.goal .s{fill:#8b949e;font-size:13px}
+    .pill{fill:#0d1117}
+    .cur{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
   </style>
-  <rect class="bg" width="1200" height="940"/>
+  <rect class="bg" width="1200" height="940" rx="14"/>
+  <rect x=".5" y=".5" width="1199" height="939" rx="14" fill="none" stroke="#30363d"/>
 
   <!-- edges -->
   <path class="e on" d="M600 84 V112 H220 V170"/>
@@ -44,12 +36,12 @@
   <path class="e" d="M600 624 V650 M600 714 V740 M600 804 V830"/>
 
   <!-- branch labels -->
-  <rect class="pill" x="140" y="130" width="160" height="24"/><text class="h" x="220" y="147">CHIP DESIGN</text>
-  <rect class="pill" x="470" y="130" width="260" height="24"/><text class="h" x="600" y="147">SEMICONDUCTOR MANUFACTURING</text>
-  <rect class="pill" x="920" y="130" width="120" height="24"/><text class="h" x="980" y="147">ROBOTICS</text>
+  <rect class="pill" x="140" y="130" width="160" height="24"/><text class="h" x="220" y="147">~/chip-design</text>
+  <rect class="pill" x="470" y="130" width="260" height="24"/><text class="h" x="600" y="147">~/semiconductor-mfg</text>
+  <rect class="pill" x="920" y="130" width="120" height="24"/><text class="h" x="980" y="147">~/robotics</text>
 
   <!-- root -->
-  <g class="done"><rect x="430" y="20" width="340" height="64" rx="14"/><text class="t" x="600" y="48">Rutgers ECE</text><text class="s" x="600" y="68">B.S. Electrical &amp; Computer Engineering · Dec 2027</text></g>
+  <g class="done"><rect x="390" y="20" width="420" height="64" rx="14"/><text class="t" x="600" y="48">$ cd ~/rutgers-ece</text><text class="s" x="600" y="68">B.S. Electrical &amp; Computer Engineering · Dec 2027</text></g>
 
   <!-- chip design -->
   <g class="now"><rect x="70" y="170" width="300" height="64" rx="14"/><text class="t" x="220" y="198">FPGA capstone</text><text class="s" x="220" y="218">per-chip ML controller · demo Dec 8</text></g>
@@ -72,5 +64,5 @@
   <g class="locked"><rect x="430" y="560" width="340" height="64" rx="14"/><text class="t" x="600" y="588">Summer 2027 internship</text><text class="s" x="600" y="608">in a fab or on a chip team</text></g>
   <g class="locked"><rect x="430" y="650" width="340" height="64" rx="14"/><text class="t" x="600" y="678">Graduate</text><text class="s" x="600" y="698">December 2027</text></g>
   <g class="locked"><rect x="430" y="740" width="340" height="64" rx="14"/><text class="t" x="600" y="768">Master's</text><text class="s" x="600" y="788">semiconductor manufacturing</text></g>
-  <g class="goal"><rect x="350" y="830" width="500" height="90" rx="18"/><text class="t" x="600" y="870">Process engineer at a leading-edge fab</text><text class="s" x="600" y="896">making the chips everything else runs on</text></g>
+  <g class="goal"><rect x="350" y="830" width="500" height="90" rx="18"/><text class="t" x="600" y="870">&gt; process engineer @ leading-edge fab<tspan class="cur">█</tspan></text><text class="s" x="600" y="896">making the chips everything else runs on</text></g>
 </svg>

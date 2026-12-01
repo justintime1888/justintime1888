@@ -1,7 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/justintime1888/justintime1888/main/assets/header-dark.svg?v=4">
-  <img src="https://raw.githubusercontent.com/justintime1888/justintime1888/main/assets/header-light.svg?v=4" alt="Justin Parra · Semiconductors, chip design and robotics · Rutgers ECE" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/justintime1888/justintime1888/main/assets/boot.svg?v=1" alt="Terminal boot log: Justin Parra, Rutgers ECE. Micromouse 1st place, wafer yield simulator and SPC fab monitor done; FPGA capstone and defect classifier in progress; target: leading-edge fab" width="100%">
+
+```console
+$ whoami
+```
 
 Every robot I've built runs on a chip someone else made. I want to be one of the people who make them.
 
@@ -14,11 +15,11 @@ Open to **2027 internships and co-ops** in **semiconductor manufacturing, proces
 [![Email](https://img.shields.io/badge/jstnp18@gmail.com-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:jstnp18@gmail.com)
 [![Résumé](https://img.shields.io/badge/Résumé-000000?style=flat-square&logo=readthedocs&logoColor=white)](https://justinparra.vercel.app/JustinMParra-1.pdf)
 
-## Path
+## `$ tree ~/path`
 
 A skill tree I'm working down, one node at a time. I finish a node before I start the next one.
 
-<img src="https://raw.githubusercontent.com/justintime1888/justintime1888/main/assets/path.svg?v=1" alt="Career path tree: chip design, semiconductor manufacturing and robotics branches meet at a 2027 internship, graduation, a master's, and the goal of process engineer at a leading-edge fab" width="100%">
+<img src="https://raw.githubusercontent.com/justintime1888/justintime1888/main/assets/path.svg?v=2" alt="Career path tree: chip design, semiconductor manufacturing and robotics branches meet at a 2027 internship, graduation, a master's, and the goal of process engineer at a leading-edge fab" width="100%">
 
 **Semiconductor manufacturing:** [wafer-yield-simulator](https://github.com/justintime1888/wafer-yield-simulator) ✓ → [spc-fab-monitor](https://github.com/justintime1888/spc-fab-monitor) ✓ → wafer-map defect classifier (now) → run-to-run control<br>
 **Chip design:** FPGA capstone (now, demo Dec 2026) → RISC-V core → cocotb verification → Tiny Tapeout<br>
@@ -26,7 +27,7 @@ A skill tree I'm working down, one node at a time. I finish a node before I star
 
 **Then:** Summer 2027 internship → graduate Dec 2027 → master's → process engineer at a leading-edge fab
 
-## Work
+## `$ ls ~/projects`
 
 | | |
 |---|---|
@@ -34,11 +35,11 @@ A skill tree I'm working down, one node at a time. I finish a node before I star
 | **Per-chip ML controller (capstone)**<br>FPGA market-data pipeline with on-chip ML that decides when to overclock, watching temperature and power. Zybo Z7, Verilog. Team project, I'm the PM and own the safety and verification work. | **[Antigravitieee](https://github.com/RutgersMicromouse/Micromouse-2027)**<br>Autonomous maze-solving micromouse. ESP32-S3, FreeRTOS, flood fill and Dijkstra, 500 Hz motion loop. 1st place, IEEE Montclair 2026. |
 | **[Weave](https://github.com/justintime1888/weave)**<br>Contributor: compiles SPICE netlists into laid-out LTspice schematics. TypeScript, ElkJS. | **[justinparra.vercel.app](https://justinparra.vercel.app)**<br>Portfolio with a 3D robot you can take apart and read the firmware for, part by part. Three.js, Vercel. |
 
-## Toolbox
+## `$ cat toolbox.txt`
 
 **Semis** yield models, SPC and control charts, Cp/Cpk · **Chips** Verilog, FPGA (Zybo Z7, Vivado) · **Firmware** C, C++, FreeRTOS, ESP32-S3, STM32, PlatformIO · **Boards** KiCad, Altium, EasyEDA, LTspice · **Control** PID and cascade PID, flood fill, A\*, Dijkstra · **Software** Python, NumPy, TypeScript, MATLAB · **Bench** oscilloscopes, logic analyzers, SMD rework
 
-## Activity
+## `$ git log --graph`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/justintime1888/justintime1888/output/github-contribution-grid-snake-dark.svg">
